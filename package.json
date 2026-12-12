@@ -1,0 +1,20 @@
+{
+  "name": "sigmagpt",
+  "version": "1.0.0",
+  "description": "A MERN based ChatGPT replica implemented from scratch using OpenAI.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/apna-college/SigmaGPT.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/apna-college/SigmaGPT/issues"
+  },
+  "homepage": "https://github.com/apna-college/SigmaGPT#readme"
+}
