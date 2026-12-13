@@ -20,7 +20,8 @@ app.listen(process.env.PORT || 8080, () => {
 
 const connectDB = async() => {
     try {
-        await mongoose.connect('mongodb://127.0.0.1:27017/test');
+    await mongoose.connect(process.env.MONGODB_URI);
+    console.log("Connected with Database!");
         console.log("Connected with Database!");
     } catch(err) {
         console.log("Failed to connect with Db", err);
